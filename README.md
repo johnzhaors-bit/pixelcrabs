@@ -116,7 +116,7 @@ PixelCrabs welcomes reproducible bug reports, focused improvements and discussio
 
 ## Upstream and licenses
 
-PixelCrabs is built on [OpenCode](https://github.com/anomalyco/opencode). OpenCode and other bundled dependencies retain their own copyright, license and notice files. See [NOTICE.md](NOTICE.md) for provenance rules.
+PixelCrabs is built on [OpenCode](https://github.com/anomalyco/opencode). ~ OpenCode and other bundled dependencies retain their own copyright, license and notice files. See [NOTICE.md](NOTICE.md) for provenance rules.
 
 Code authored for this public repository is available under the [MIT License](LICENSE), unless a file or bundled component states otherwise. The MIT license in this repository does not apply to unpublished PixelCrabs services, private source code, trademarks or separately distributed third-party resources.
 
