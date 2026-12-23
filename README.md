@@ -7,7 +7,7 @@
 <p align="center"><strong>Have an idea? Make it real.</strong></p>
 
 <p align="center">
-  An open-source, local-first visual AI development workspace built on OpenCode.
+  An open-source, local-first visual AI development workspace.
   Describe an app, preview the real result, point at what should change, and keep iterating in actual source code.
 </p>
 
@@ -23,7 +23,7 @@
 
 Most AI coding tools understand files. PixelCrabs also helps you work from the running interface:
 
-- **Build with an established agent core** — OpenCode provides sessions, models, tools, permissions and source changes.
+- **One development workflow** — keep conversations, model choices, tools, permissions and source changes together.
 - **Preview the real project** — work against the application's actual development runtime instead of a disposable mockup.
 - **Point, box-select and multi-select** — turn visible UI feedback into structured evidence for the same coding agent.
 - **Keep projects local** — your source remains in your own project directory and stays usable with normal developer tools.
@@ -35,7 +35,7 @@ Most AI coding tools understand files. PixelCrabs also helps you work from the r
 ```text
 Describe a goal
       ↓
-OpenCode works in the real project
+AI works in the real project
       ↓
 PixelCrabs starts and presents the development runtime
       ↓
@@ -52,7 +52,7 @@ The public edition is Web-first. It is intended for studying, modifying and runn
 
 | Area | Public direction |
 | --- | --- |
-| Coding engine | Pinned OpenCode source with upstream licenses and attribution |
+| Coding workflow | Sessions, models, tools, permissions and source changes |
 | Web projects | Discovery, local development runtime, preview and visual feedback |
 | Models | User-configured providers, API keys and compatible local services |
 | Skills and tools | Local Skills, MCP and reviewed extension interfaces |
@@ -65,7 +65,7 @@ The hosted PixelCrabs account system, platform model credentials and billing, cl
 
 The repository has restarted with a clean public history. Its reviewed source snapshot is derived from the final public commit of the legacy repository and includes:
 
-- a pinned OpenCode engine snapshot under `upstream/opencode`;
+- the coding engine source under `upstream/opencode`;
 - the local Web runtime, preview gateway and static export foundation under `packages/local-runtime`;
 - the generic desktop system-network bridge under `packages/platform-desktop`;
 - public tests and a Linux smoke workflow.
@@ -82,7 +82,7 @@ node packages/local-runtime/bin/static-preview.mjs /absolute/path/to/your/site
 
 The selected directory must contain `index.html`. Open the localhost URL printed in the terminal and press **Ctrl+C** to stop. Framework projects such as React, Vue, Next.js, Nuxt and Astro should use their own development server.
 
-To work with the pinned OpenCode engine, install **Bun 1.3.14** and use its preserved lockfile:
+To run the coding engine, install **Bun 1.3.14** and use its preserved lockfile:
 
 ```sh
 cd upstream/opencode
@@ -114,9 +114,9 @@ The [CI workflow](.github/workflows/opencode-smoke.yml) documents the broader lo
 
 PixelCrabs welcomes reproducible bug reports, focused improvements and discussion about the public Web workflow. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
-## Upstream and licenses
+## Third-party notices and licenses
 
-PixelCrabs is built on [OpenCode](https://github.com/anomalyco/opencode). ~ OpenCode and other bundled dependencies retain their own copyright, license and notice files. See [NOTICE.md](NOTICE.md) for provenance rules.
+Bundled third-party components retain their own copyright, license and notice files. See [NOTICE.md](NOTICE.md) for component attribution and provenance.
 
 Code authored for this public repository is available under the [MIT License](LICENSE), unless a file or bundled component states otherwise. The MIT license in this repository does not apply to unpublished PixelCrabs services, private source code, trademarks or separately distributed third-party resources.
 

@@ -13,7 +13,7 @@ Thank you for helping improve PixelCrabs.
 ## Pull requests
 
 1. Keep each change focused on one problem.
-2. Preserve the OpenCode boundary: OpenCode owns the general coding agent, model loop, sessions, tools and source editing.
+2. Preserve the coding workflow boundary: use the existing agent, model loop, sessions, tools and source editing APIs.
 3. Add or update tests for behavior changes.
 4. Document new dependencies, licenses, network access and platform requirements.
 5. Do not add hosted PixelCrabs services, private endpoints, commercial resources or credentials.
